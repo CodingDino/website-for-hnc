@@ -1,0 +1,9 @@
+body {
+    background-color: hsl(232, 100%, 36%);
+}
+p {
+    color: hsl(300, 50%, 50%);
+    text-align: left;
+    font-size: 20px;
+    font-family: "Ubuntu", sans-serif
+}
