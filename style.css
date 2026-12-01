@@ -1,8 +1,17 @@
 body {
-    background-color: hsl(232, 100%, 36%);
-}
-p {
+    /*background-color: hsl(232, 100%, 36%);*/
     color: hsl(300, 50%, 50%);
+}
+
+header {
+    background-color: antiquewhite
+}
+
+.navbutton {
+    background-color: aquamarine
+}
+
+p {
     text-align: left;
     font-size: 20px;
     font-family: "Ubuntu", sans-serif
