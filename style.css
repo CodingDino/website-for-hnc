@@ -1,14 +1,41 @@
 body {
     /*background-color: hsl(232, 100%, 36%);*/
-    color: hsl(300, 50%, 50%);
+    color: #bf40bf;
 }
 
 header {
-    background-color: antiquewhite
+    background-color: #faebd7;
 }
 
+/*
+.centergroup {
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    vertical-align: center;
+}
+*/
+nav {
+    background-color: aquamarine;
+    border-style:groove;
+}
 .navbutton {
-    background-color: aquamarine
+    background-color: aquamarine;
+    width: 130px;
+    height:40px;
+    padding:5px;
+    
+    border-width: 1px;
+    border-style: dashed;
+    border-color: dimgray;
+    border-radius:10px;
+    
+    margin:5px;
+    display: inline-block;
+    
+    /* Fixes vertical offset/align issues when text is multi-line */
+    vertical-align: middle;
+    text-align: center;
 }
 
 p {
